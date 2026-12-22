@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs><linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12142b"/><stop offset="1" stop-color="#123524"/></linearGradient></defs>
+  <rect width="1200" height="360" fill="url(#f)"/>
+  <text x="70" y="150" font-family="Arial, sans-serif" font-size="92" font-weight="900" fill="#ffffff">m4t3u21</text>
+  <text x="74" y="215" font-family="Arial, sans-serif" font-size="34" fill="#b9bce0">Administrativo · Direito · Projetos digitais</text>
+  <text x="74" y="285" font-size="40">🌙 🎲 ⚖️ 📊</text>
+  <text x="980" y="150" font-size="90">🎮</text>
+</svg>
