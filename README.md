@@ -4,9 +4,9 @@
 
 # Olá, eu sou o m4t3u21 👋
 
-**Administrativo | Direito | Projetos digitais**
+**Administrativo | Direito | Aprendendo programação**
 
-Trabalho na área administrativa, curso Direito e crio projetos digitais úteis para o dia a dia, para a família e para os amigos. Estou aprendendo programação na prática, construindo e publicando projetos reais.
+Trabalho na área administrativa e curso Direito. Programação ainda é novidade para mim: estou aprendendo aos poucos, por curiosidade, fazendo projetinhos simples para praticar. O Noite de Jogos é um dos primeiros.
 
 📍 Angra dos Reis, RJ, Brasil
 
@@ -50,7 +50,7 @@ Os jogos:
 
 - 📊 Controle administrativo, inventário patrimonial, conciliação de dados e serviços de facilities.
 - ⚖️ Direito, com interesse em carreira pública.
-- 💻 Projetos digitais e automação de tarefas do dia a dia.
+- 💻 Aprendendo programação aos poucos, com projetos simples para praticar.
 
 ## 🎯 Interesses
 
