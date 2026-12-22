@@ -1,28 +1,57 @@
 <p align="center"><img src="banner.svg" alt="m4t3u21" width="100%"></p>
 
+<div align="center">
+
 # Olá, eu sou o m4t3u21 👋
 
-Trabalho na área administrativa, curso Direito e gosto de criar projetos digitais úteis para o dia a dia, para a família e para os amigos. Estou aprendendo programação na prática, construindo e publicando projetos reais.
+**Administrativo | Direito | Projetos digitais**
+
+Trabalho na área administrativa, curso Direito e crio projetos digitais úteis para o dia a dia, para a família e para os amigos. Estou aprendendo programação na prática, construindo e publicando projetos reais.
 
 📍 Angra dos Reis, RJ, Brasil
 
-## Projeto em destaque
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/m4t3u21)
 
-### 🌙 [Noite de Jogos](https://github.com/m4t3u21/Noite-de-Jogos)
+</div>
 
-Mini-jogos para jogar em grupo direto no navegador, sem cadastro e funcionando offline depois da primeira abertura:
+## 🚀 Projeto publicado
 
-- ❓ Quem sou eu?
-- 🔤 Quem é mais pica?
-- 🎭 Mímica
-- 👁️ Quem é o impostor?
+| Projeto | Descrição | Situação |
+| :--- | :--- | :--- |
+| 🌙 **[Noite de Jogos](https://github.com/m4t3u21/Noite-de-Jogos)** | Mini-jogos para jogar em grupo direto no navegador, sem cadastro e funcionando offline depois da primeira abertura. | Publicado · [▶ Jogar agora](https://m4t3u21.github.io/Noite-de-Jogos/) |
 
-▶ **[Jogar agora](https://m4t3u21.github.io/Noite-de-Jogos/)**
+Os jogos:
 
-## O que uso
+- ❓ **Quem sou eu?** — os amigos dão dicas e você descobre quem é.
+- 🔤 **Quem é mais pica?** — sorteie uma letra, cada um defende um nome e o grupo entra em consenso sobre o melhor.
+- 🎭 **Mímica** — sem falar nada, só gestos, com cronômetro opcional.
+- 👁️ **Quem é o impostor?** — um jogador não sabe a palavra secreta. Descubram quem é.
 
-`HTML` · `CSS` · `JavaScript` · `GitHub Pages` · `Excel` · `PowerPoint`
+## 🖼️ Projeto em ação
 
-## Interesses
+<div align="center">
+  <img src="assets/noite-de-jogos.svg" width="300" alt="Tela inicial do Noite de Jogos" />
+  <br />
+  <strong>Noite de Jogos</strong> — tela inicial
+</div>
+
+## 🛠️ O que uso
+
+<div align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="PowerPoint" />
+</div>
+
+## 📚 Áreas de atuação e estudo
+
+- 📊 Controle administrativo, inventário patrimonial, conciliação de dados e apresentações gerenciais.
+- ⚖️ Direito, com interesse em carreira pública.
+- 💻 Projetos digitais e automação de tarefas do dia a dia.
+
+## 🎯 Interesses
 
 🎣 Pesca · ⚽ Esportes · 📚 História e Direito · 🎮 Jogos em grupo · 🏃 Corrida
