@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="760" viewBox="0 0 460 760">
+  <rect width="460" height="760" rx="36" fill="#12142b"/>
+  <text x="36" y="86" font-family="Arial, sans-serif" font-size="42" font-weight="900" fill="#ffffff">Noite de Jogos</text>
+  <text x="36" y="122" font-family="Arial, sans-serif" font-size="20" fill="#b9bce0">🎄 Edição de Natal: chama a galera</text>
+  <g font-family="Arial, sans-serif" fill="#ffffff">
+    <rect x="36" y="155" width="388" height="118" rx="22" fill="#3b5bff"/>
+    <text x="62" y="205" font-size="27" font-weight="800">❓ Quem sou eu?</text>
+    <text x="62" y="240" font-size="19" opacity=".92">Os amigos dão dicas e você descobre.</text>
+    <rect x="36" y="290" width="388" height="118" rx="22" fill="#d94f30"/>
+    <text x="62" y="340" font-size="27" font-weight="800">🔤 Quem é mais pica?</text>
+    <text x="62" y="375" font-size="19" opacity=".92">Sorteie a letra e defendam o melhor.</text>
+    <rect x="36" y="425" width="388" height="118" rx="22" fill="#12805f"/>
+    <text x="62" y="475" font-size="27" font-weight="800">🎭 Mímica</text>
+    <text x="62" y="510" font-size="19" opacity=".92">Sem falar nada: só gestos.</text>
+    <rect x="36" y="560" width="388" height="118" rx="22" fill="#6d28a8"/>
+    <text x="62" y="610" font-size="27" font-weight="800">👁️ Quem é o impostor?</text>
+    <text x="62" y="645" font-size="19" opacity=".92">Um não sabe a palavra. Descubram.</text>
+  </g>
+</svg>

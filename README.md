@@ -30,7 +30,7 @@ Os jogos:
 ## 🖼️ Projeto em ação
 
 <div align="center">
-  <img src="assets/noite-de-jogos.svg" width="300" alt="Tela inicial do Noite de Jogos" />
+  <img src="assets/noite-de-jogos-v2.svg" width="300" alt="Tela inicial do Noite de Jogos" />
   <br />
   <strong>Noite de Jogos</strong> — tela inicial
 </div>
