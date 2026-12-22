@@ -48,7 +48,7 @@ Os jogos:
 
 ## 📚 Áreas de atuação e estudo
 
-- 📊 Controle administrativo, inventário patrimonial, conciliação de dados e apresentações gerenciais.
+- 📊 Controle administrativo, inventário patrimonial, conciliação de dados e serviços de facilities.
 - ⚖️ Direito, com interesse em carreira pública.
 - 💻 Projetos digitais e automação de tarefas do dia a dia.
 
