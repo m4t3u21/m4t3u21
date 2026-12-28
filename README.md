@@ -6,7 +6,7 @@
 
 **Administrativo | Direito | Aprendendo programação**
 
-Trabalho na área administrativa e curso Direito. Programação ainda é novidade para mim: estou aprendendo aos poucos, por curiosidade, fazendo projetinhos simples para praticar. O Noite de Jogos é um dos primeiros.
+Trabalho na área administrativa e curso Direito. Programação ainda é novidade para mim: estou aprendendo aos poucos, por curiosidade, fazendo projetinhos simples para praticar. Os dois jogos abaixo são os que já publiquei.
 
 📍 Angra dos Reis, RJ, Brasil
 
@@ -14,26 +14,21 @@ Trabalho na área administrativa e curso Direito. Programação ainda é novidad
 
 </div>
 
-## 🚀 Projeto publicado
+## 🎮 Jogos publicados
 
-| Projeto | Descrição | Situação |
+| Jogo | Descrição | Situação |
 | :--- | :--- | :--- |
+| 🏝️ **[365 Ilhas](https://github.com/m4t3u21/365-ilhas)** | Simulador de deus em Angra dos Reis e na Ilha Grande: você coloca os primeiros humanos e o povo constrói, guerreia, reza e atravessa as eras sozinho. | Publicado · [▶ Jogar agora](https://m4t3u21.github.io/365-ilhas/) |
 | 🌙 **[Noite de Jogos](https://github.com/m4t3u21/Noite-de-Jogos)** | Mini-jogos para jogar em grupo direto no navegador, sem cadastro e funcionando offline depois da primeira abertura. | Publicado · [▶ Jogar agora](https://m4t3u21.github.io/Noite-de-Jogos/) |
 
-Os jogos:
+**365 Ilhas** — mundo começando vazio, clãs evoluindo em ritmos diferentes, fé e profetas, guerras, barcos cruzando a baía e eras que vão da caverna até o espaço, sem recomeço.
+
+**Noite de Jogos** — quatro mini-jogos pra turma:
 
 - ❓ **Quem sou eu?** — os amigos dão dicas e você descobre quem é.
 - 🔤 **Quem é mais pica?** — sorteie uma letra, cada um defende um nome e o grupo entra em consenso sobre o melhor.
 - 🎭 **Mímica** — sem falar nada, só gestos, com cronômetro opcional.
 - 👁️ **Quem é o impostor?** — um jogador não sabe a palavra secreta. Descubram quem é.
-
-## 🖼️ Projeto em ação
-
-<div align="center">
-  <img src="assets/noite-de-jogos-v2.svg" width="300" alt="Tela inicial do Noite de Jogos" />
-  <br />
-  <strong>Noite de Jogos</strong> — tela inicial
-</div>
 
 ## 🛠️ O que uso
 
