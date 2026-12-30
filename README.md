@@ -30,6 +30,10 @@ Trabalho na área administrativa e curso Direito. Programação ainda é novidad
 - 🎭 **Mímica** — sem falar nada, só gestos, com cronômetro opcional.
 - 👁️ **Quem é o impostor?** — um jogador não sabe a palavra secreta. Descubram quem é.
 
+## 📅 Planner 2027
+
+**[Planner 2027](https://github.com/m4t3u21/Planner-2027)** — planner pessoal com tarefas, hábitos, metas e finanças. [▶ Abrir o Planner](https://m4t3u21.github.io/Planner-2027/)
+
 ## 🛠️ O que uso
 
 <div align="center">
